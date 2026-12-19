@@ -1,0 +1,6 @@
+# Compiled binaries (distributed via GitHub Releases)
+*.exe
+*.pdb
+*.obj
+*.user
+.vs/
